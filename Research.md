@@ -1,5 +1,3 @@
-#Research
-
 ##Problem Statement
 It’s critical yet difficult to engage middle school students to take charge of their health through educational units
 
