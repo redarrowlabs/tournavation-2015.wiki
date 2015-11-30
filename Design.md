@@ -12,7 +12,7 @@ Participants need to make a connection with their behavior and person health out
  * easy/effortless
 * Adaptive
  * personalized
- * relate-able
+ * relatable
  * tailored
  * purposeful
  * flexible
