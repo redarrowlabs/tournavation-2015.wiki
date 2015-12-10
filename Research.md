@@ -5,8 +5,9 @@
 #Ubiquitous Language
 - Educational Units: subject matter specific curriculum that need to be covered.
 - Lessons: the teacher's tactical approach to covering each unit.
-- Health Mentor: teachers, club leaders, program mentors
-- Participants: students (middle school), family, friends
+- Health Mentor: teachers, club leaders, program mentors.
+- Participants: students (middle school), family, friends.
+- Health Behavior: a term used to generalize measured health metrics.
 
 #Journey Themes
 
