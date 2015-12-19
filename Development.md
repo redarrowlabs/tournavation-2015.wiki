@@ -22,6 +22,7 @@ This is a [Node@5.0.1](https://nodejs.org/en/) web application and NPM@3.5.2 for
 [React@^0.14.3](https://facebook.github.io/react/) is used as the client and server UI framework.
 
 # Source Structure
+```
 .
 ├── bin
 |   └── run-clean.js           // Command line script to clean project
@@ -52,3 +53,4 @@ This is a [Node@5.0.1](https://nodejs.org/en/) web application and NPM@3.5.2 for
 ├── .babelrc                   // Babel configuration file
 ├── package.json               // Node project file.  Contains dependencies and scripts
 ├── server.bable.js            // babel registration (runtime transpilation for node)
+```
