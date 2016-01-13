@@ -1,3 +1,29 @@
+# Development Process, Issue Labels, and Milestones
+## Process Overview
+The project is following a “Scrumban” style work queue.  To help manage the work and to keep things organized, GitHub issue labels and milestones are applied to work items.  Issues can contain more than one label and also change labels.  HuBoard helps to visually represent the status of work items as team members contribute to the project.  Once an item is in the Backlog, it is prioritized, and then moved into the Ready status for development to start. 
+
+## HuBoard Labels - Scrumban
+* Backlog
+* Ready
+* Working
+* Code Review
+* Design / UX
+* Deployed (Ready for QA)
+* Done
+
+## GitHub Issue Labels
+* **Bug** – an issue with the application that needs to be investigated
+* **Duplicate** – a duplicate item; these should be closed when applicable
+* **Enhancement** – an enhancement on an existing feature  
+* **Feature Request** – a request for a new feature
+* **Help Wanted** – a work item that a project contributor would like help with
+* **Invalid** – something that is not valid for the project; these should be closed when applicable
+* **Needs Discussion** – something that requires discussion from the project team
+* **Needs More Info** – bugs or features that may need more info
+* **Question** – a work item with an open question
+* **User Story** – a new feature; preferably targeting a user behavior
+* **Wontfix** – an issue or bug that will not be addressed; these should be closed when applicable
+
 # Technology
 
 ## Node
