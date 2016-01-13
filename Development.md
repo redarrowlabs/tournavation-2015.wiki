@@ -1,4 +1,4 @@
-# Development Process, Issue Labels, and Milestones
+# Process, Issue Labels, and Milestones
 ## Process Overview
 The project is following a “Scrumban” style work queue.  To help manage the work and to keep things organized, GitHub issue labels and milestones are applied to work items.  Issues can contain more than one label and also change labels.  HuBoard helps to visually represent the status of work items as team members contribute to the project.  Once an item is in the Backlog, it is prioritized, and then moved into the Ready status for development to start. 
 
