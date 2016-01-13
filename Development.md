@@ -24,6 +24,9 @@ The project is following a “Scrumban” style work queue.  To help manage the 
 * **User Story** – a new feature; preferably targeting a user behavior
 * **Wontfix** – an issue or bug that will not be addressed; these should be closed when applicable
 
+## Milestones
+Milestones associate issues with specific project phases.  Milestone labels also help make items appear properly on the HuBoard.  Once prioritized into the backlog, a work item should have a milestone assigned so project contributors know when to work on it.
+
 # Technology
 
 ## Node
