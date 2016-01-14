@@ -20,6 +20,7 @@ The project is following a “Scrumban” style work queue.  To help manage the 
 * **Invalid** – something that is not valid for the project; these should be closed when applicable
 * **Needs Discussion** – something that requires discussion from the project team
 * **Needs More Info** – bugs or features that may need more info
+* **Needs design/us** - a feature that needs some design/styling/ux work
 * **Question** – a work item with an open question
 * **User Story** – a new feature; preferably targeting a user behavior
 * **Wontfix** – an issue or bug that will not be addressed; these should be closed when applicable
