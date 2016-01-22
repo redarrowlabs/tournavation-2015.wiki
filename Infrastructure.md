@@ -37,5 +37,7 @@ Jenkins is a platform that has many available plugins to make it work how you'd 
 ### Communication
 * Slack Notification Plugin: Used for sending notifications to Slack on each build project based on what you define.
 
+### Build Pipeline
+
 
 
