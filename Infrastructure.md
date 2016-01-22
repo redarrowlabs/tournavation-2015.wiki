@@ -37,7 +37,8 @@ Jenkins is a platform that has many available plugins to make it work how you'd 
 ### Communication
 * Slack Notification Plugin: Used for sending notifications to Slack on each build project based on what you define.
 
-### Build Pipeline
+### Build Pipeline example:
+Pull Master from GitHub and Build > Stop Development Node Service > Clear Development Workspace > Deploy to Development Server > Run NPM scripts > Start Development Node Service
 
-
+In this example pipeline we get the master from GitHub and run the build on the build server. If successful then we stop the HealthHero Node service that we created using NSSM and delete the current version of the site. From there we get the master from GitHub and run our NPM scripts to call to babel which is used to transpile the ES2015 JS code to ES5 so node can run it. From there we start the Node service using NSSM which makes the site accessible again.
 
