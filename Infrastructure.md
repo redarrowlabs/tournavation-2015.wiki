@@ -1,8 +1,26 @@
 # Infrastructure Configuration and Options
 
 ## Overview
-The project uses Node.js by default for serving the application. In order to make this run as a service we've used NSSM (Non-Sucking Service Manager) to create an NPM service called HealthHero to allow the web app to keep running while not logged in. To build and deploy the application we utilize Jenkins master and slave servers. In a test environment we utilized two Azure VMs running on cloudapp.net. We did the builds on the Jenkins master and deployed to the Jenkins slave. Not an ideal production environment but good for testing.
+The project uses Node.js by default for serving the application. In order to make this run as a service we've created an NPM service called HealthHero to allow the web app to keep running while not logged in. To build and deploy the application we utilize Jenkins master and slave servers. In a test environment we utilized two Azure VMs running on cloudapp.net. We did the builds on the Jenkins master and deployed to the Jenkins slave. Not an ideal production environment but good for testing.
 
+## How to get your own working copy of HealthHero:
+* Go to https://www.vagrantup.com/downloads.html to download and install Vagrant
+* Go to https://www.virtualbox.org/wiki/Downloads to download and install VirtualBox.
+* Setup a directory where you want to store the application and open that directory in a command prompt.
+* Run this command: *vagrant init jerry-locke/HealthHero_Jenkins_Master*
+* Once complete you can start the server using: *vagrant up*
+
+### Additional notes on Vagrant
+* To learn about the different Vagrant commands you can reference: https://www.vagrantup.com/docs/getting-started/
+* Without any port forwarding setup you should be able to access your Jenkins configuration on your host machine by going to http://localhost:8080
+* A key component to the current design of Vagrant is to use NAT and not bridged networking however bridged is still an option if you want it. Additionally you can use public or private networking options. You can port forward from the host (your host) to the guest (the VM) by using the same ports or different ones (e.g. forward port 80 to 8080). If you forward port 80 to 8080 then you can just go to http://localhost on your host and you should see Jenkins (as this will forward to port 8080).
+
+### Notes about using SSL on the site.
+* For security reasons we've packaged this with a self signed cert. You will need to install your own CA cert if you want to secure the HealthHero site.
+
+***
+
+# Manual Configuration
 
 ## Server Options
 * **Build Controller (Master)** - Server responsible for initiating the builds and hosting the CI application
