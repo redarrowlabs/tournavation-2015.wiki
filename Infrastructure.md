@@ -8,7 +8,8 @@ The project uses Node.js by default for serving the application. In order to mak
 * Go to https://www.virtualbox.org/wiki/Downloads to download and install VirtualBox.
 * Setup a directory where you want to store the application and open that directory in a command prompt.
 * Run this command: *vagrant init jerry-locke/HealthHero_Jenkins_Master*
-* Once complete you can start the server using: *vagrant up*
+* Edit the Vagrantfile and uncomment the *config.vm.network "forwarded_port", guest: 80, host:8080* line and save the file.
+* Start the server using the *vagrant up* command.
 
 ### Additional notes on Vagrant
 * To learn about the different Vagrant commands you can reference: https://www.vagrantup.com/docs/getting-started/
