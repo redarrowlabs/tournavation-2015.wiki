@@ -10,10 +10,11 @@ The project uses Node.js by default for serving the application. In order to mak
 * Run this command: *vagrant init jerry-locke/HealthHero_Jenkins_Master*
 * Edit the Vagrantfile and uncomment the *config.vm.network "forwarded_port", guest: 80, host:8080* line and save the file.
 * Start the server using the *vagrant up* command.
+* Connect to Jenkins by using going to http://localhost:8080 on your host pc.
+* Run the Build HealthHero job to build and run HealthHero.
 
 ### Additional notes on Vagrant
 * To learn about the different Vagrant commands you can reference: https://www.vagrantup.com/docs/getting-started/
-* Without any port forwarding setup you should be able to access your Jenkins configuration on your host machine by going to http://localhost:8080
 * A key component to the current design of Vagrant is to use NAT and not bridged networking however bridged is still an option if you want it. Additionally you can use public or private networking options. You can port forward from the host (your host) to the guest (the VM) by using the same ports or different ones (e.g. forward port 80 to 8080). If you forward port 80 to 8080 then you can just go to http://localhost on your host and you should see Jenkins (as this will forward to port 8080).
 
 ### Notes about using SSL on the site.
