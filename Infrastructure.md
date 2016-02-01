@@ -8,7 +8,7 @@ The project uses Node.js by default for serving the application. In order to mak
 * Go to https://www.virtualbox.org/wiki/Downloads to download and install VirtualBox.
 * Setup a directory where you want to store the application and open that directory in a command prompt.
 * Run this command: *vagrant init jerry-locke/HealthHero_Jenkins_Master*
-* Edit the Vagrantfile and uncomment the *config.vm.network "forwarded_port", guest: 80, host:8080* line and save the file.
+* Edit the Vagrantfile and uncomment the *config.vm.network "forwarded_port", guest: 80, host:8080* line. Change the guest port from 80 to 8080 and save the file.
 * Start the server using the *vagrant up* command.
 * Connect to Jenkins by using going to http://localhost:8080 on your host pc.
 * Run the Build HealthHero job to build and run HealthHero.
